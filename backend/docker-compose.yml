@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  auth-backend:
+    build: .
+    ports:
+      - '3001:3001'
+    volumes:
+      - auth_data:/data
+
+volumes:
+  auth_data:
